@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="st1" class="org.example.Student">
+        <property name = "age" value="21"/>
+        <property name="rollno" value="101"/>
+        <property name = "pen" ref= "p1"/>
+
+
+
+
+</bean>
+
+<bean id="st2" class="org.example.Student">
+</bean>
+    <bean class="org.example.Teacher">
+
+    </bean>
+    <bean id="p1" class="org.example.Pen">
+    </bean>
+
+
+</beans>
