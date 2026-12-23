@@ -1,46 +1,17 @@
 package org.example ;
 public class Student {
-    private Pen pen;
-
-
-    public Pen getPen() {
-        return pen;
-    }
-
-    public void setPen(Pen pen) {
-        this.pen = pen;
-    }
-
-    public int getRollno() {
-        return rollno;
-    }
-
-    public void setRollno(int rollno) {
-        this.rollno = rollno;
-    }
-
     private int age;
-    private int rollno;
+    private int rollno ;
+    private Writer writer ;
 
-
-    public int getAge() {
-        return age;
-    }
-
-    public void setAge(int age) {
+    public Student(int age, int rollno, Writer writer) {
         this.age = age;
+        this.rollno = rollno;
+        this.writer = writer;
     }
 
-    public Student() {
-        System.out.println("student ids created");
-    }
-
-    public void Studentshow() {
-        System.out.println("show method ");
-
-
-    }
-    public void Writeexam(){
-     pen.write();
+    public void Writeexam()
+    {
+     writer.write();
     }
 }

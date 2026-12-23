@@ -4,22 +4,14 @@
        xsi:schemaLocation="
         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
 
-    <bean id="st1" class="org.example.Student">
-        <property name = "age" value="21"/>
-        <property name="rollno" value="101"/>
-        <property name = "pen" ref= "p1"/>
-
-
-
-
-</bean>
-
-<bean id="st2" class="org.example.Student">
-</bean>
-    <bean class="org.example.Teacher">
-
+    <bean id="st1" class="org.example.Student" autowire = "constructor" >
+        <constructor-arg index ="0" value ="21"/>
+        <constructor-arg index ="1" value ="2"/>
+        <constructor-arg index ="2" ref ="p1"/>
     </bean>
-    <bean id="p1" class="org.example.Pen">
+    <bean id="p1" class="org.example.Pen" primary ="true">
+    </bean>
+    <bean id="p2" class="org.example.Pencil" >
     </bean>
 
 
